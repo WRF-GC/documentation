@@ -194,7 +194,7 @@ This is following the guidance in the `WRF-Chem User's Guide <https://ruc.noaa.g
 
 Configuration of chemistry is within the ``&chem`` section.
 
-**For WRF-GC chemistry,** set ``chem_opt = 233``. Set ``chemdt = 10`` for 27km and resolution and scale down for higher resolutions, including for nested domains.
+**For WRF-GC chemistry,** set ``chem_opt = 233`` and ``wetscav_onoff = 1``. Set ``chemdt = 10`` for 27km and resolution and scale down for higher resolutions, including for nested domains.
 
 **You can control individual processes in GEOS-Chem** using:
 
